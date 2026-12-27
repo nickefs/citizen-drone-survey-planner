@@ -1,5 +1,7 @@
 # UAV Survey Waypoint Generator
 
+> **This is the original version and is no longer updated.** The current planner is in [citizen-drone-survey-planner-vercel](https://github.com/nickefs/citizen-drone-survey-planner-vercel) and runs at [survey-planner.nefs.gr](https://survey-planner.nefs.gr). Use that one for missions: its CSV also carries the photo spacing and camera values for the companion computer.
+
 A web-based tool for planning UAV mapping surveys. The user draws a survey polygon on an interactive satellite map, optionally selects a home position, and the application generates an optimized sequence of survey waypoints.
 
 ## Preview
